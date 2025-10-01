@@ -7,5 +7,5 @@ import (
 
 func main() {
 	info, _ := debug.ReadBuildInfo()
-	fmt.Printf("Version: %s", info.Main.Version)
+	fmt.Printf("Version: %s\n", info.Main.Version)
 }
